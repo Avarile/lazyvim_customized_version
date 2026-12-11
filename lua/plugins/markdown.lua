@@ -1,0 +1,10 @@
+-- Never run linters on Markdown files
+return {
+  "mfussenegger/nvim-lint",
+  opts = {
+    linters_by_ft = {
+      markdown = {},
+      ["markdown.mdx"] = {},
+    },
+  },
+}
